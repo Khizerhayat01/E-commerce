@@ -1,0 +1,92 @@
+.Product {
+    cursor: pointer;
+    width: 25%;
+    text-align: center;
+    margin: 0 auto;
+
+
+    @media (max-width: 600px) {
+        
+        width: 30%;
+        text-align: center;
+    }
+
+    &-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+
+    &-Container {
+        border: 1px solid rgba($color: #2c2c2c1a, $alpha: 0.5);
+        width: 80%;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        text-align: left;
+
+        @media (max-width: 600px) {
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+       
+    }
+
+    &-Cart {
+    padding: 12px 16px;
+    background-color: var(--secandary-text-color);
+    color: white;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    user-select: none;
+    overflow: hidden;
+    transition:all;
+    scale: 1;
+    width: 100%;
+    }
+
+    &-Cart:hover {
+        background-color: var(--accent-color);
+        transform: 0.4s;
+        transition: all;
+    }
+
+    &-image-container {
+      
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;   
+        backface-visibility: hidden;
+        object-fit: cover;
+        height: 300px;
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    &-Image {
+        
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    &-Info {
+        text-align: left;
+        width: 20%;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+}

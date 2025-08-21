@@ -1,0 +1,42 @@
+.Footer {
+    border-top: 30px;
+    width: 100%;
+    color: aliceblue;
+    &-Container {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: #36454F;
+        margin-top: 30px;
+        
+        
+    }
+
+    &-Social {
+        text-align: left;
+    }
+
+    &-Icon {
+        display: flex;
+        align-items: flex-start;
+        padding: 0;
+        justify-content: space-between;
+        gap: 10px;
+        text-align: left;
+    }
+
+    .Link-Hover {
+        list-style: none;
+        font-size: 20px;
+    }
+
+    &-Link {
+        margin: 0;
+        text-align: left ;
+    }
+
+    &-Service  h3:first-child {
+        margin-bottom: 16px;
+        color: aliceblue;
+      }
+}
+

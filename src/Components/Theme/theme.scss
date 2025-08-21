@@ -1,0 +1,29 @@
+.app {
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.app.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.dark .theme-container {
+  background-color: #000;
+  color: #fff;
+}
+
+.light .theme-container {
+  background-color: #fff;
+  color: #000;
+}

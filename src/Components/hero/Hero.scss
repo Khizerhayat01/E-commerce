@@ -1,0 +1,134 @@
+.Hero {
+    height: 80vh;
+    background-image: url('./../../assets/pexels-cottonbro-6626361-removebg-preview.png');
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-color: rgba($color: #000000, $alpha: 0.5);
+    background-size: cover;
+
+
+    @media (max-width:600px) {
+        height: 75vh;
+       }
+    
+
+    &-inside {
+        height: 100%;
+        background-color: rgba($color: #000000, $alpha: 0.65);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-repeat: no-repeat;
+        overflow: hidden;
+
+        @media (max-width:600px) {
+            display: flex;
+            
+            align-items: center;
+            flex-direction: column;
+          }
+       
+
+    }
+
+    &-Health {
+        color: E2725A;
+    }
+
+    &-Content {
+        text-align: left;
+        gap: 5px;
+
+        @media (max-width:600px) {
+            text-align: center;
+            gap: 4px;
+           }
+       
+
+        .heading {
+            color: rgb(255, 255, 255);
+            font-size: 3rem;
+            margin: 0%;
+            line-height: normal;
+            opacity: 0;
+            transform: translateX(-50%);
+            animation: slideIn 1s ease-out forwards;
+            user-select: none;
+
+            @media (max-width:600px) {
+                font-size: 2.5rem; 
+                margin-top: 10px;               
+            }
+        }
+        .sub-heading {
+            color:  rgb(255, 146, 146);
+            justify-content: flex-start;
+            margin: 0%;
+        }
+
+        .cta {
+            margin-top: 16px;
+            opacity: 0;
+            animation: slideOut 0.8s ease-out forwards;
+            transition: all;
+        }
+
+        @media (max-width:600px) {
+           margin-top: 14px;
+          }
+       
+
+    }
+
+    &-Image {
+        width: 500px;
+        height: 500px;
+        background-image: url(../../assets/pexels-cottonbro-6626361-removebg-preview.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        opacity: 1;
+        animation: floatUpDown 2s ease-in-out infinite, pulse 1.5s ease-in-out forwards;
+        
+        @media (max-width:600px) {
+            width: 300px;
+            height: 300px;                
+        }
+    }
+}
+
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes slideOut {
+    to {
+        opacity: 1;
+    }
+}
+@keyframes floatUpDown {
+    0%, 100% {
+      transform: translateY(0);
+     
+    }
+    
+    50% {
+      transform: translateY(-10px);
+       // You can adjust the height
+    }
+  }
+  @keyframes pulse {
+    0% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0;
+      transform: translateX(10px);
+    }
+    100% {
+        opacity: 1;
+
+    }
+  }  

@@ -1,0 +1,50 @@
+#root {
+  
+  margin: 0 auto;
+  
+  text-align: center;
+}
+/* .dark .App {
+  background-color: #000;
+  color: #fff;
+}
+.dark #root .app {
+  background-color: #000;
+  color: #fff;
+}
+
+.light .App {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Example for buttons or other components */
+/* .dark button {
+  background-color: #222;
+  color: #fff;
+}
+
+.light button {
+  background-color: #eee;
+  color: #000;
+}
+.App {
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.App.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.App.dark {
+  background-color: #000000;
+  color: #ffffff;
+} */ 
+
+button {
+  
+  padding: 10px 20px;
+  cursor: pointer;
+}
